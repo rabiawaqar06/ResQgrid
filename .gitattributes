@@ -1,0 +1,6 @@
+# Normalise line endings so the project builds the same on Windows, macOS and Linux.
+* text=auto
+
+# Binary assets must never be changed by git.
+*.png binary
+*.ttf binary

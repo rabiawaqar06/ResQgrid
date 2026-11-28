@@ -1,0 +1,20 @@
+Loaded data\scenario_04_dynamic_events.txt: 20 locations, 34 connections, 6 robots, 24 requests, 13 events
+========== FINAL STATISTICS ==========
+steps run:            61
+completed:            24
+failed:               0
+  unreachable:        0
+  not served:         0
+remaining:            0
+average response:     9.70833
+max response:         28
+robot utilization %:  54.918
+total distance:       200
+total battery used:   262
+conflicts:            4
+reassignments:        1
+reroutes:             2
+battery rejections:   1
+dijkstra runs:        28
+execution time (ms):  1.7814
+======================================
