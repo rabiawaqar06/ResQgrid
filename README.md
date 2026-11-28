@@ -8,6 +8,10 @@ time steps, writes a log line for every change, and prints final statistics. All
 structures are written by us: **no STL containers and no external libraries**. The same input
 always gives byte-identical output.
 
+<img width="1589" height="887" alt="image" src="https://github.com/user-attachments/assets/ed0d2403-1076-47e6-b62d-21eac1ba91eb" />
+<img width="1600" height="900" alt="s04_t6" src="https://github.com/user-attachments/assets/4a98b03c-536d-4e54-8124-4ce0547e4a4b" />
+<img width="1600" height="900" alt="scenario_provided_end" src="https://github.com/user-attachments/assets/cf29dcaa-2d6e-4328-b55b-82381c7e2313" />
+
 ## Team
 
 | Member | Roll no. | Built |
